@@ -1,3 +1,10 @@
+"""
+Copyright start
+MIT License
+Copyright (c) 2026 Fortinet Inc
+Copyright end
+"""
+
 """Offline tests for Execute GraphQL Query - a loopback fake Horizon3.ai
 server, no network and no real credentials."""
 
