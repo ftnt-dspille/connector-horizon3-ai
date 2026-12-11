@@ -7,9 +7,9 @@
   "cs_approved": false,
   "cs_compatible": true,
   "category": "Attack surface management",
-  "icon_small_name": "",
+  "icon_small_name": "horizon_small.png",
   "icon_large_name": "horizon_large.png",
-  "help_online": "",
+  "help_online": "https://docs.fortinet.com/document/fortisoar/1.0.0/horizon3-ai/horizon3-ai-v1-1-0",
   "configuration": {
     "fields": [
       {
@@ -40,7 +40,7 @@
         "visible": true,
         "editable": true,
         "value": true,
-        "description": "Verify SSL certificate"
+        "description": "Verify the TLS certificate of the Horizon3.ai server before sending the API token. Turn this off only for a test server that uses a self-signed certificate."
       }
     ]
   },
@@ -70,7 +70,7 @@
           "visible": true,
           "editable": true,
           "value": 50,
-          "description": "Number of results per page"
+          "description": "Number of results to return per page. Defaults to 50 when left blank."
         },
         {
           "title": "Text Search",
@@ -79,7 +79,7 @@
           "required": false,
           "visible": true,
           "editable": true,
-          "description": "Search across all text columns",
+          "description": "Free-text search applied across all text columns of the pentest list, such as operation name or client.",
           "tooltip": "Search across all text columns"
         },
         {
@@ -112,7 +112,7 @@
             "Ascending",
             "Descending"
           ],
-          "description": "Direction to sort results",
+          "description": "Direction to sort results in. Applies when Sort By is set; the default is Ascending.",
           "tooltip": "Sort results in ascending or descending order"
         },
         {
@@ -128,7 +128,7 @@
             "Schedule Date",
             "Cancellation Date"
           ],
-          "description": "Which date field to filter by",
+          "description": "Date field that the Date From and Date To range applies to. Defaults to Launch Date when left blank.",
           "tooltip": "Select which date field to apply the date range filters to"
         },
         {
@@ -181,7 +181,7 @@
           "required": false,
           "visible": true,
           "editable": true,
-          "description": "Filter by client name",
+          "description": "Return only pentest operations that belong to this client, matched on the client name in Horizon3.ai.",
           "tooltip": "Filter by client name"
         },
         {
@@ -191,7 +191,7 @@
           "required": false,
           "visible": true,
           "editable": true,
-          "description": "Include attack paths in the response",
+          "description": "Include each pentest's attack paths in the response. This makes the response larger for big result sets.",
           "tooltip": "Include attack paths in the response"
         },
         {
@@ -201,7 +201,7 @@
           "required": false,
           "visible": true,
           "editable": true,
-          "description": "Include weaknesses in the response",
+          "description": "Include each pentest's weaknesses (findings) in the response. This makes the response larger for big result sets.",
           "tooltip": "Include weaknesses in the response"
         }
       ],
@@ -220,7 +220,7 @@
     {
       "operation": "get_attack_paths",
       "title": "Get Attack Paths",
-      "description": "Retrieve attack paths for a specific pentest",
+      "description": "Retrieve the attack paths discovered in a specific pentest operation, one page at a time",
       "category": "investigation",
       "annotation": "get_attack_paths",
       "parameters": [
@@ -249,7 +249,7 @@
           "required": false,
           "visible": true,
           "editable": true,
-          "description": "Number of results per page"
+          "description": "Number of results to return per page. Defaults to 50 when left blank."
         }
       ],
       "output_schema": {
@@ -298,7 +298,7 @@
           "visible": true,
           "required": false,
           "value": 50,
-          "description": "Number of results per page"
+          "description": "Number of results to return per page. Defaults to 50 when left blank."
         }
       ],
       "output_schema": {
@@ -345,7 +345,7 @@
           "editable": true,
           "visible": true,
           "required": false,
-          "description": "Optional operationName to run when the document contains several operations"
+          "description": "Optional name of the operation to run when the query document contains several operations."
         }
       ],
       "output_schema": {
