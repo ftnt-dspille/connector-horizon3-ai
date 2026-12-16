@@ -9,7 +9,7 @@
   "category": "Attack surface management",
   "icon_small_name": "horizon_small.png",
   "icon_large_name": "horizon_large.png",
-  "help_online": "https://docs.fortinet.com/document/fortisoar/1.0.0/horizon3-ai/horizon3-ai-v1-1-0",
+  "help_online": "https://docs.fortinet.com/document/fortisoar/1.0.0/horizon3-ai",
   "configuration": {
     "fields": [
       {
